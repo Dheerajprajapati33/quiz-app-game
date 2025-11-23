@@ -1,4 +1,4 @@
-📘 Quiz App – Interactive Web Quiz Game (HTML, CSS, JavaScript) live link here:-
+📘 Quiz App – Interactive Web Quiz Game (HTML, CSS, JavaScript) live link here:- https://dheerajprajapati33.github.io/quiz-app-game/
 
 A fully responsive and interactive Quiz Application built using HTML, CSS, and JavaScript, with live questions fetched from an online API (Open Trivia DB).
 This project includes features like category selection, difficulty modes, timer per question, and dark/light theme toggle.
